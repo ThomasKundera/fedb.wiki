@@ -34,6 +34,8 @@ Short (less than 5 mn?) videos to explain basic concepts in physics and math tha
 ### Optics
 
 #### Opti0.0 : What is optics?
+[opti0_0](opti0_0)
+
 - What is light?
 - How does it propagates?
 - Human vision
@@ -60,7 +62,7 @@ Short (less than 5 mn?) videos to explain basic concepts in physics and math tha
 #### Mech6.0 : 
 
 
-### Thermdynamics
+### Thermodynamics
 
 
 ### Astronomy
