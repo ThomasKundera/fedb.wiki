@@ -36,12 +36,6 @@ Short (less than 5 mn?) videos to explain basic concepts in physics and math tha
 #### Opti0.0 : What is optics?
 [opti0_0](opti0_0)
 
-- What is light?
-- How does it propagates?
-- Human vision
-- Optical systems
-- Geometrical optics and it's limits
-
 #### Opti1.0 : Perspective
 
 
